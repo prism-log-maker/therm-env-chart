@@ -1,0 +1,1 @@
+Reads thermal sensor dotenv sync deltas from stdin and prints a line-buffered minimal ASCII bar chart of drift counts.
